@@ -1,7 +1,7 @@
 
 *Process*:
 - **experts** perform backlog creation (EPICS, US), US formalization (maybe later involve students)
-- **students** divided teams equally *without specialization*
+- **students** divided into equal teams *without specialization*
 During sprints:
 - **experts** assign US from backlog to the specific team, trying to distribute domain among all teams equally
 - maybe run first several sprints without division by teams, divide by teams a bit later
