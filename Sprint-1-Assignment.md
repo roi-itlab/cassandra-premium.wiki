@@ -8,5 +8,5 @@ Number | Issue | Assigned
 4. |[Calculate road traffic](https://github.com/roi-itlab/datagen/issues/6)| Московская Елизавета, Елена Бакулева, Анна Стриганова
 5. |[Display generated routes on the map](https://github.com/roi-itlab/web/issues/4)| Моржаретто Илья, Константин Мазунин
 6. |[Create and display density map](https://github.com/roi-itlab/web/issues/5)| Спирин Даниил
-7. |[Create Python ML template app](https://github.com/roi-itlab/web/issues/5)| Пащенко Борис
+7. |[Create Python ML template app](https://github.com/roi-itlab/learning/issues/1)| Пащенко Борис
 
