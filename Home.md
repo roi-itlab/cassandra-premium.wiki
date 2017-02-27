@@ -1,5 +1,3 @@
-Welcome to the cassandra-premium wiki!
+Welcome to the Cassandra Premium Project Wiki!
 
-Contents:
-
-[[Process|Process]]
+[[Sprint 1 Assignment|Sprint-1-Assignment]]
