@@ -1,1 +1,1 @@
-[27.02.2017](https://github.com/roi-itlab/cassandra-premium/wiki/27.02.2017)  
+[01.03.2017](https://github.com/roi-itlab/cassandra-premium/wiki/01.03.2017)  
