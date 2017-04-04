@@ -6,6 +6,8 @@ Experience - randomized attribute, depends on Age (less then `Age - 18`)
 Work end = Work start + Work duration  
 Home - randomized location (civil POIs - schools, etc)  
 Work - randomized location (business POIs), depends on Home  
+Route distance - per day, depends on Home & Work
+
 
 ### Driver private attributes (not available to ML)  
 Skill factor - randomized attribute, depends on Experience  
