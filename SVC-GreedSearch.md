@@ -36,12 +36,16 @@ __Оптимальная разделяющая гиперплоскость д�
     <td>**Method**</td>
     <td>50k_time</td> 
     <td>250k_time</td> 
-    <td>?</td> 
+    <td>1. Profit</td> 
+    <td>2. Profit</td> 
+    <td>brier_score</td> 
+    <td>log_loss</td> 
 </tr>
 <tr> 
     <td>knn</td>
     <td>~60s</td>
     <td>~600s</td> 
+    <td></td> 
     <td></td> 
 </tr>
 <tr> 
@@ -52,3 +56,22 @@ __Оптимальная разделяющая гиперплоскость д�
 </tr>
  
 </table>
+KNN
+Isotonic:
+	Brier: 0.1437
+	Profit: -0.0021
+
+1. Profit:  0.101833324905 , deals:  0.6328
+2: Profit:  -0.0112311679195 , deals:  0.3672
+log_loss:  0.451587485258
+SVC
+Isotonic:
+	Brier: 0.1473
+	Profit: -0.0026
+  
+
+avg / total       0.78      0.80      0.76    125000
+
+1. Profit:  0.0803543701573 , deals:  0.734088
+2: Profit:  -0.0094341958648 , deals:  0.265912
+log_loss:  0.485006359091
